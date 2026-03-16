@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+*.json
+firebase deploy --onlyapplet-config.json
+firebase deploy --onlyblueprint.json
+*.json
+firebase deploy --onlyapplet-config.json
+firebase deploy --onlyblueprint.json
